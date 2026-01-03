@@ -4,11 +4,10 @@ Register abstractions discovered by Stitch as new primitives.
 """
 
 from __future__ import annotations
-from typing import Callable, Any
+from typing import Callable
 
-from .types import Type, INT, LIST_INT, arrow, ArrowType
+from .types import Type, INT, LIST_INT, arrow
 from .primitives import PrimitiveFunc, PRIMITIVES
-from .ast import Expr, App, Primitive, Lambda, Var, Literal
 
 
 # Abstractions discovered by Stitch (Phase 3)

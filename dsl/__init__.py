@@ -56,4 +56,9 @@ __all__ = [
     # De Bruijn
     "to_debruijn",
     "from_debruijn",
+    # Generator
+    "generate_program",
+    "gen_expr",
+    # S-Expression
+    "to_sexpr",
 ]

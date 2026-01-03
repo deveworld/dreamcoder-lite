@@ -9,17 +9,15 @@ import argparse
 import json
 import random
 from pathlib import Path
-from typing import Any
 from collections import Counter
 
 import sys
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from dsl import evaluate, EvalError, Literal, Var, App, Primitive
-from dsl.generator import generate_program, MAX_DEPTH
+from dsl import evaluate, EvalError
+from dsl.generator import generate_program
 from dsl.sexpr import to_sexpr
-from dsl.types import LIST_INT, INT
 
 
 # Test inputs for execution

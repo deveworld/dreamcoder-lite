@@ -9,7 +9,6 @@ Implements the full wake-sleep learning loop:
 
 from __future__ import annotations
 import argparse
-import json
 import sys
 from pathlib import Path
 
@@ -17,15 +16,14 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from dsl.abstractions import register_stitch_abstractions, LEARNED_ABSTRACTIONS
 from dsl.generator import generate_program
-from dsl import evaluate, EvalError, Literal
+from dsl import Literal
 from dsl.sexpr import to_sexpr
-from neural.vocab import DSL_TOKENS, VOCAB, TOKEN2IDX, encode
+from neural.vocab import TOKEN2IDX
 
 
 def generate_with_abstractions(count: int, seed: int = 42) -> list[dict]:
     """Generate programs using learned abstractions."""
     import random
-    from dsl.types import LIST_INT, INT
     from dsl.ast import App, Primitive
 
     rng = random.Random(seed)
