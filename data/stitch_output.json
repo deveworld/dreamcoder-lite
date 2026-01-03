@@ -1,0 +1,36 @@
+{
+  "abstractions": [
+    {
+      "name": "fn_0",
+      "body": "(cdr x)",
+      "arity": 0
+    },
+    {
+      "name": "fn_1",
+      "body": "(fold #1 #0 x)",
+      "arity": 2
+    },
+    {
+      "name": "fn_2",
+      "body": "(cons #0 x)",
+      "arity": 1
+    },
+    {
+      "name": "fn_3",
+      "body": "(if_list (is_empty #0))",
+      "arity": 1
+    },
+    {
+      "name": "fn_4",
+      "body": "(if_int (is_empty #0))",
+      "arity": 1
+    }
+  ],
+  "rewritten_sample": [
+    "(car (cons (fn_1 (+ (- 1 1) (- 3 2)) (lam (lam $0))) (cdr nil)))",
+    "(fold (lam (lam $1)) (fn_1 (fold (lam (lam 2)) (fn_4 x (+ 2 2) (- 3 1)) (fn_3 x (cdr nil) nil)) (lam (lam $0))) nil)",
+    "(fn_1 (car (fn_2 (+ 3 (* 1 3)))) (lam (lam (if_int (gt $0 $0) $0 $0))))",
+    "(+ (fold (lam (lam $0)) (fold (lam (lam 3)) (* (- 2 3) (+ 1 2)) (if_list (gt 1 2) x x)) (fn_3 (cons 1 nil) x fn_0)) (fn_1 (fold (lam (lam $1)) (fn_4 nil 2 (+ 0 0)) (cons (+ 0 3) (cdr nil))) (lam (lam $1))))",
+    "(- (fn_4 fn_0 (car (cons (+ 0 1) (cdr nil))) (fold (lam (lam $1)) (fn_4 x (+ 1 3) (+ 0 0)) (if_list (gt 2 1) x x))) (fold (lam (lam $0)) (fold (lam (lam 3)) (+ (- 0 3) (* 3 1)) (if_list (gt 0 3) x fn_0)) (fn_3 (cons 0 nil) x (cons (- 3 0) nil))))"
+  ]
+}
